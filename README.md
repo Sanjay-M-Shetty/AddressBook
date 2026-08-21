@@ -17,16 +17,16 @@ The "Address Book Application" is a command-line program developed in C to store
 
 AddressBook/
 │
-├── main.c          # Entry point and menu-driven loop
-├── addressbook.c   # Core implementation of features and validation
-├── addressbook.h   # Header file containing structs and function prototypes
-├── database.csv    # Persistent file storage for contacts
-└── Makefile        # Compilation instructions
+├── main.c
+├── addressbook.c
+├── addressbook.h
+├── database.csv
+└── README.md
 
 
 🛠️ Technical Highlights & Learning Outcomes
 
-Structures & Memory: Utilizes C struct types to organize contact attributes efficiently.
-Input Validation: Enforces strict regex/pattern checking for 10-digit mobile numbers and standardized email formats.
-File Handling: Implements FILE I/O operations to read/write contact databases for data persistence.
-Modular Code Base: Separates declarations, driver logic, and helper functions across dedicated source and header files.
+* Structures & Memory: Utilizes C `struct` types to organize contact attributes efficiently.
+* Input Validation: Enforces strict regex/pattern checking for 10-digit mobile numbers and standardized email formats.
+* File Handling: Implements `FILE` I/O operations to read and write contact databases for data persistence.
+* Modular Codebase: Separates declarations, driver logic, and helper functions across dedicated source and header files.
